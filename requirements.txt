@@ -4,7 +4,7 @@ access==1.1.9
 affine==2.4.0
 aiofiles==24.1.0
 aiohappyeyeballs==2.6.1
-aiohttp==3.13.2
+aiohttp==3.14.4
 aiosignal==1.4.0
 aiosqlite==0.21.0
 alabaster==1.0.0
@@ -28,7 +28,7 @@ astunparse==1.6.3
 atpublic==5.1
 attrs==25.4.0
 audioread==3.1.0
-Authlib==1.6.5
+Authlib==1.9.1
 autograd==1.8.0
 babel==2.17.0
 backcall==0.2.0
@@ -37,7 +37,7 @@ beautifulsoup4==4.13.5
 betterproto==2.0.0b6
 bigframes==2.29.1
 bigquery-magics==0.10.3
-bleach==6.3.0
+bleach==6.4.0
 blinker==1.9.0
 blis==1.3.3
 blobfile==3.1.0
@@ -108,7 +108,7 @@ distro==1.9.0
 dlib==19.24.6
 dm-tree==0.1.9
 docstring_parser==0.17.0
-docutils==0.21.2
+docutils==0.23.1
 dopamine_rl==4.1.2
 duckdb==1.3.2
 earthengine-api==1.5.24
@@ -132,7 +132,7 @@ fastprogress==1.0.3
 fastrlock==0.8.3
 fasttransform==0.0.2
 ffmpy==1.0.0
-filelock==3.20.0
+filelock==4.3.0
 fiona==1.10.1
 firebase-admin==6.9.0
 Flask==3.1.2
@@ -160,7 +160,7 @@ gitdb==4.0.12
 GitPython==3.1.45
 glob2==0.7
 google==3.0.0
-google-adk==1.19.0
+google-adk==2.5.0
 google-ai-generativelanguage==0.6.15
 google-api-core==2.28.1
 google-api-python-client==2.187.0
@@ -320,7 +320,7 @@ librmm-cu12==25.10.0
 librosa==0.11.0
 libucx-cu12==1.19.0
 libucxx-cu12==0.46.0
-lightgbm==4.6.0
+lightgbm==4.7.0
 linkify-it-py==2.0.3
 llvmlite==0.43.0
 locket==1.0.0
@@ -334,13 +334,13 @@ MarkupSafe==3.0.3
 matplotlib==3.10.0
 matplotlib-inline==0.2.1
 matplotlib-venn==1.1.2
-mcp==1.22.0
+mcp==1.30.0
 mdit-py-plugins==0.5.0
 mdurl==0.1.2
 mgwr==2.2.1
 miniKanren==1.0.5
 missingno==0.5.2
-mistune==3.1.4
+mistune==3.3.4
 mizani==0.13.5
 mkl==2025.3.0
 ml_dtypes==0.5.4
@@ -361,13 +361,13 @@ narwhals==2.12.0
 natsort==8.4.0
 nbclassic==1.3.3
 nbclient==0.10.2
-nbconvert==7.16.6
+nbconvert==7.17.2
 nbformat==5.10.4
 ndindex==1.10.1
 nest-asyncio==1.6.0
 networkx==3.6
 nibabel==5.3.2
-nltk==3.9.1
+nltk==3.10.4
 notebook==6.5.7
 notebook_shim==0.2.4
 numba==0.60.0
@@ -395,7 +395,7 @@ nvidia-nvtx-cu12==12.6.77
 nvtx==0.2.13
 nx-cugraph-cu12 @ https://pypi.nvidia.com/nx-cugraph-cu12/nx_cugraph_cu12-25.10.0-py3-none-any.whl
 oauth2client==4.1.3
-oauthlib==3.3.1
+oauthlib==4.0.1
 omegaconf==2.3.0
 onemkl-license==2025.3.0
 openai==2.8.1
@@ -403,7 +403,7 @@ opencv-contrib-python==4.12.0.88
 opencv-python==4.12.0.88
 opencv-python-headless==4.12.0.88
 openpyxl==3.1.5
-opentelemetry-api==1.37.0
+opentelemetry-api==1.45.2
 opentelemetry-exporter-gcp-logging==1.11.0a0
 opentelemetry-exporter-gcp-monitoring==1.11.0a0
 opentelemetry-exporter-gcp-trace==1.11.0
@@ -417,7 +417,7 @@ opt_einsum==3.4.0
 optax==0.2.6
 optree==0.18.0
 orbax-checkpoint==0.11.28
-orjson==3.11.4
+orjson==3.13.0
 ormsgpack==1.12.0
 osqp==1.0.5
 overrides==7.7.0
@@ -437,7 +437,7 @@ peewee==3.18.3
 peft==0.18.0
 pexpect==4.9.0
 pickleshare==0.7.5
-pillow==11.3.0
+pillow==13.0.0
 platformdirs==4.5.0
 plotly==5.24.1
 plotnine==0.14.5
@@ -466,8 +466,8 @@ ptyprocess==0.7.0
 PuLP==3.3.0
 py-cpuinfo==9.0.0
 py4j==0.10.9.7
-pyarrow==18.1.0
-pyasn1==0.6.1
+pyarrow==26.0.1
+pyasn1==0.6.5
 pyasn1_modules==0.4.2
 pycairo==1.29.0
 pycocotools==2.0.10
@@ -575,7 +575,7 @@ sniffio==1.3.1
 snowballstemmer==3.0.1
 sortedcontainers==2.4.0
 soundfile==0.13.1
-soupsieve==2.8
+soupsieve==4.0
 soxr==1.0.0
 spacy==3.8.11
 spacy-legacy==3.0.12
@@ -597,7 +597,7 @@ spreg==1.8.4
 SQLAlchemy==2.0.44
 sqlalchemy-spanner==1.17.1
 sqlglot==25.20.2
-sqlparse==0.5.3
+sqlparse==0.6.1
 srsly==2.5.2
 sse-starlette==3.0.3
 stanio==0.5.1
@@ -606,7 +606,7 @@ statsmodels==0.14.5
 stringzilla==4.2.3
 stumpy==1.13.0
 sympy==1.14.0
-tables==3.10.2
+tables==3.12.0
 tabulate==0.9.0
 tbb==2022.3.0
 tblib==3.2.2
@@ -639,18 +639,18 @@ tokenizers==0.22.1
 toml==0.10.2
 tomlkit==0.13.3
 toolz==0.12.1
-torch==2.9.0+cu126
+torch==2.13.0
 torchao==0.10.0
 torchaudio==2.9.0+cu126
 torchdata==0.11.0
 torchsummary==1.5.1
 torchtune==0.6.1
 torchvision==0.24.0+cu126
-tornado==6.5.1
+tornado==6.6.1
 tqdm==4.67.1
 traitlets==5.7.1
 traittypes==0.2.3
-transformers==4.57.2
+transformers==5.25.0
 treelite==4.4.1
 treescope==0.1.10
 triton==3.5.0
